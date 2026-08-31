@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushal Dhoot | Search Engine Projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=3.6">
+</head>
+<body>
+
+<div id="canvas-container"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cr"></div>
+
+<!-- HUD OVERLAYS -->
+<div class="hud-scanlines"></div>
+<div class="hud-grid-overlay"></div>
+
+<nav>
+  <div class="nav-logo">KD</div>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="index.html">Categories</a></li>
+    <li><a href="npm.html">NPM</a></li>
+    <li><a href="node_three.html">Node/Three</a></li>
+    <li><a href="python.html">Python</a></li>
+    <li><a href="web.html">Web</a></li>
+  </ul>
+  <div class="nav-hud-controls">
+    <button class="hud-audio-btn" id="audio-toggle" title="Toggle audio sound effects">// SOUND: OFF</button>
+  </div>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="../index.html">Home</a>
+  <a href="index.html">Categories</a>
+  <a href="npm.html">NPM</a>
+  <a href="node_three.html">Node/Three</a>
+  <a href="python.html">Python</a>
+  <a href="web.html">Web</a>
+</div>
+
+<section id="projects">
+  <div class="sec-header reveal">
+    <span class="sec-num">01</span>
+    <h2 class="sec-title">Search Engine Projects</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <!-- FEATURED: NOVI -->
+  <div class="featured-card reveal">
+    <div class="cd cd-tl"></div><div class="cd cd-tr"></div><div class="cd cd-bl"></div><div class="cd cd-br"></div>
+    <div class="feat-img-wrap">
+      <img src="../novi_screenshot.png" alt="Novi Search Engine" onerror="this.style.display='none';document.getElementById('feat-fallback-novi').style.display='flex'">
+      <div id="feat-fallback-novi" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:90px;background:linear-gradient(135deg,rgba(0,245,255,0.05),rgba(123,47,255,0.1))">🔍</div>
+      <div class="feat-overlay"></div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-badge"><div class="badge-dot"></div>Self-Hosted · Private</div>
+      <div class="feat-title">NOVI SEARCH ENGINE</div>
+      <div class="project-tags" style="margin-bottom:16px">
+        <span class="tag tag-web" style="color:#61dafb;border-color:rgba(97,218,251,.3)">React</span>
+        <span class="tag tag-py" style="color:#f7df1e;border-color:rgba(247,223,30,.3)">Vite</span>
+        <span class="tag tag-java" style="color:#0db7ed;border-color:rgba(13,183,237,.3)">Docker</span>
+        <span class="tag tag-cx">SearXNG</span>
+      </div>
+      <p class="feat-desc">A private, self-hosted search engine interface built with React and Vite, powered by a local Docker-based SearXNG backend. Novi aggregates results from Google, DuckDuckGo, and Bing through a clean, modern zero-tracking interface. Features include Web, Image, News, and Video search with local browser history, bookmarks, keyboard shortcuts, and full dark/light theming — all without any tracking or cookies.</p>
+      <div class="feat-features">
+        <div class="feat-item">Web / Image / News / Video</div>
+        <div class="feat-item">Zero Tracking</div>
+        <div class="feat-item">Local History & Bookmarks</div>
+        <div class="feat-item">Search Suggestions</div>
+        <div class="feat-item">Dark / Light Themes</div>
+        <div class="feat-item">Keyboard Shortcuts</div>
+        <div class="feat-item">Docker Backend</div>
+        <div class="feat-item">Responsive Design</div>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/kd-kushaldhoot/novi-SEARCH_ENGINE" target="_blank" class="proj-link">⬡ GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">KUSHAL DHOOT</div>
+  <div class="footer-copy">© 2025 · B.TECH CSE AI/ML · GITAM</div>
+</footer>
+
+<script src="../three.min.js"></script>
+<script src="../three-bg.js?v=3.6"></script>
+<script src="../script.js?v=3.6"></script>
+</body>
+</html>

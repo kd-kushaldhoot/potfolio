@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushal Dhoot | Node.js / Three.js Projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=3.6">
+</head>
+<body>
+
+<div id="canvas-container"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cr"></div>
+
+<!-- HUD OVERLAYS -->
+<div class="hud-scanlines"></div>
+<div class="hud-grid-overlay"></div>
+
+<nav>
+  <div class="nav-logo">KD</div>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="index.html">Categories</a></li>
+    <li><a href="searchengine.html">Search Engine</a></li>
+    <li><a href="npm.html">NPM</a></li>
+    <li><a href="python.html">Python</a></li>
+    <li><a href="web.html">Web</a></li>
+  </ul>
+  <div class="nav-hud-controls">
+    <button class="hud-audio-btn" id="audio-toggle" title="Toggle audio sound effects">// SOUND: OFF</button>
+  </div>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="../index.html">Home</a>
+  <a href="index.html">Categories</a>
+  <a href="searchengine.html">Search Engine</a>
+  <a href="npm.html">NPM</a>
+  <a href="python.html">Python</a>
+  <a href="web.html">Web</a>
+</div>
+
+<section id="projects">
+  <div class="sec-header reveal">
+    <span class="sec-num">01</span>
+    <h2 class="sec-title">Node.js / Three.js Projects</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <!-- FEATURED: MOTION SLICE -->
+  <div class="featured-card reveal">
+    <div class="cd cd-tl"></div><div class="cd cd-tr"></div><div class="cd cd-bl"></div><div class="cd cd-br"></div>
+    <div class="feat-img-wrap">
+      <video src="../motion slice .mp4" autoplay loop muted playsinline style="width:100%;height:100%;object-fit:cover"></video>
+      <div class="feat-overlay"></div>
+    </div>
+    <div class="feat-body">
+      <div class="feat-badge"><div class="badge-dot"></div>Full-Stack WebGL Game</div>
+      <div class="feat-title">MOTION SLICE</div>
+      <div class="project-tags" style="margin-bottom:16px">
+        <span class="tag tag-py" style="color:#f7df1e;border-color:rgba(247,223,30,.3)">Node.js</span>
+        <span class="tag tag-web">WebSockets</span>
+        <span class="tag tag-cx">THREE.js</span>
+        <span class="tag tag-ai" style="color:#ff9900;border-color:rgba(255,153,0,.3);background:rgba(255,153,0,.05)">Express</span>
+      </div>
+      <p class="feat-desc">A full-stack WebGL motion-controlled game where your smartphone acts as a sword controller for a PC browser game. Your phone's gyroscope and accelerometer send orientation data over WebSockets at 30Hz, which the PC game interpolates to smoothly animate a 3D sword in THREE.js. Slice fruits with physical swings — complete with haptic vibration feedback on hit, calibration math, and a custom network protocol.</p>
+      <div class="feat-features">
+        <div class="feat-item">Phone → PC Control</div>
+        <div class="feat-item">30Hz Gyroscope Stream</div>
+        <div class="feat-item">THREE.js 3D Engine</div>
+        <div class="feat-item">WebSocket Protocol</div>
+        <div class="feat-item">Haptic Feedback</div>
+        <div class="feat-item">Calibration System</div>
+        <div class="feat-item">PWA Controller</div>
+        <div class="feat-item">QR Code Connect</div>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/kd-kushaldhoot" target="_blank" class="proj-link">⬡ GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">KUSHAL DHOOT</div>
+  <div class="footer-copy">© 2025 · B.TECH CSE AI/ML · GITAM</div>
+</footer>
+
+<script src="../three.min.js"></script>
+<script src="../three-bg.js?v=3.6"></script>
+<script src="../script.js?v=3.6"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kushal Dhoot | NPM Projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=3.6">
+</head>
+<body>
+
+<div id="canvas-container"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cr"></div>
+
+<!-- HUD OVERLAYS -->
+<div class="hud-scanlines"></div>
+<div class="hud-grid-overlay"></div>
+
+<nav>
+  <div class="nav-logo">KD</div>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="index.html">Categories</a></li>
+    <li><a href="searchengine.html">Search Engine</a></li>
+    <li><a href="node_three.html">Node/Three</a></li>
+    <li><a href="python.html">Python</a></li>
+    <li><a href="web.html">Web</a></li>
+  </ul>
+  <div class="nav-hud-controls">
+    <button class="hud-audio-btn" id="audio-toggle" title="Toggle audio sound effects">// SOUND: OFF</button>
+  </div>
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="../index.html">Home</a>
+  <a href="index.html">Categories</a>
+  <a href="searchengine.html">Search Engine</a>
+  <a href="node_three.html">Node/Three</a>
+  <a href="python.html">Python</a>
+  <a href="web.html">Web</a>
+</div>
+
+<section id="projects">
+  <div class="sec-header reveal">
+    <span class="sec-num">01</span>
+    <h2 class="sec-title">NPM Projects</h2>
+    <div class="sec-line"></div>
+  </div>
+
+  <div class="projects-grid">
+    <!-- NOVI SEARCH ENGINE -->
+    <div class="project-card reveal">
+      <img src="../novi_screenshot.png" alt="Novi Search Engine" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(0,245,255,0.05),rgba(123,47,255,0.05))"></div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag tag-web" style="color:#61dafb;border-color:rgba(97,218,251,.3)">React</span>
+          <span class="tag tag-py" style="color:#f7df1e;border-color:rgba(247,223,30,.3)">Vite</span>
+          <span class="tag tag-java" style="color:#0db7ed;border-color:rgba(13,183,237,.3)">Docker</span>
+          <span class="tag tag-cx">SearXNG</span>
+        </div>
+        <div class="project-title">NOVI SEARCH ENGINE</div>
+        <p class="project-desc">A private, self-hosted search engine interface built with React and Vite. Novi aggregates results from Google, DuckDuckGo, and Bing via a local Docker-powered SearXNG backend, offering a modern, zero-tracking search experience with local history and bookmarks.</p>
+        <div class="project-links">
+          <a href="https://github.com/kd-kushaldhoot/novi-SEARCH_ENGINE" target="_blank" class="proj-link">⬡ GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MOTION SLICE -->
+    <div class="project-card reveal">
+      <video src="../motion slice .mp4" class="project-img" autoplay loop muted playsinline style="object-fit:cover"></video>
+      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(255,45,120,0.05),rgba(0,245,255,0.03))"></div>
+      <div class="project-body">
+        <div class="project-tags">
+          <span class="tag tag-py" style="color:#f7df1e;border-color:rgba(247,223,30,.3)">Node.js</span>
+          <span class="tag tag-web">WebSockets</span>
+          <span class="tag tag-cx">THREE.js</span>
+        </div>
+        <div class="project-title">MOTION SLICE</div>
+        <p class="project-desc">A full-stack WebGL motion-controlled game where your smartphone acts as a sword controller for a PC browser game. Uses high-frequency WebSockets to relay gyroscope data at 30Hz for real-time 3D fruit slicing.</p>
+        <div class="project-links">
+          <a href="https://github.com/kd-kushaldhoot" target="_blank" class="proj-link">⬡ GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">KUSHAL DHOOT</div>
+  <div class="footer-copy">© 2025 · B.TECH CSE AI/ML · GITAM</div>
+</footer>
+
+<script src="../three.min.js"></script>
+<script src="../three-bg.js?v=3.6"></script>
+<script src="../script.js?v=3.6"></script>
+</body>
+</html>

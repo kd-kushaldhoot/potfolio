@@ -767,3 +767,11 @@ footer{position:relative;z-index:2;border-top:1px solid var(--border);padding:28
 .drop-pulse {
   animation: dropPulseAnim 1.25s ease-in-out;
 }
+
+/* New skill tiles 18-23 */
+.skill-tile:nth-child(18){--tile-grad:linear-gradient(135deg,#00f5ff,#7b2fff);--tile-glow:rgba(0,245,255,.3);--tile-color:#00f5ff}
+.skill-tile:nth-child(19){--tile-grad:linear-gradient(135deg,#7b2fff,#ff2d78);--tile-glow:rgba(123,47,255,.3);--tile-color:#7b2fff}
+.skill-tile:nth-child(20){--tile-grad:linear-gradient(135deg,#ff2d78,#ffe600);--tile-glow:rgba(255,45,120,.3);--tile-color:#ff2d78}
+.skill-tile:nth-child(21){--tile-grad:linear-gradient(135deg,#ffe600,#00ff88);--tile-glow:rgba(255,230,0,.3);--tile-color:#ffe600}
+.skill-tile:nth-child(22){--tile-grad:linear-gradient(135deg,#00ff88,#00f5ff);--tile-glow:rgba(0,255,136,.3);--tile-color:#00ff88}
+.skill-tile:nth-child(23){--tile-grad:linear-gradient(135deg,#00f5ff,#ff2d78);--tile-glow:rgba(0,245,255,.3);--tile-color:#00f5ff}
