@@ -1,0 +1,18 @@
+/* Paper finish shared by the homepage and project pages. */
+:root{--paper:#faf7ef}
+body{background-image:url("../images/paper-grain.webp");background-repeat:repeat;background-size:180px 180px}
+.paper-underline>.paper-ink-target{position:relative;display:inline-block;isolation:isolate}
+.paper-underline>.paper-ink-target::after{content:"";position:absolute;pointer-events:none;z-index:-1;left:.01em;right:-.06em;bottom:.04em;height:.054em;background:var(--accent);border-radius:72% 38% 46% 50%;transform:rotate(-1.2deg) scaleX(1);transform-origin:left center}
+.paper-underline{--ink-duration:.66s}
+#contact .paper-ink-target::after{background:#dc987a}
+.paper-mount{position:relative;padding:.34rem;background:var(--paper);box-shadow:0 1px 3px #30211535;transform:rotate(-.55deg)}
+.feature:nth-of-type(even) .paper-mount{transform:rotate(.5deg)}
+.paper-mount::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,#a98759 49%,transparent 51%) 0 0,linear-gradient(225deg,#a98759 49%,transparent 51%) 100% 0,linear-gradient(45deg,#a98759 49%,transparent 51%) 0 100%,linear-gradient(315deg,#a98759 49%,transparent 51%) 100% 100%;background-repeat:no-repeat;background-size:clamp(.57rem,1.2vw,.88rem) clamp(.57rem,1.2vw,.88rem)}
+.paper-photo-shot .shot-label{padding-bottom:.22rem;border-bottom:1px solid var(--rule)}
+@media(prefers-reduced-motion:no-preference){
+ .paper-animation-ready .paper-underline:not(.paper-in-view)>.paper-ink-target::after{transform:rotate(-1.2deg) scaleX(0)}
+ .paper-animation-ready .paper-underline.paper-in-view>.paper-ink-target::after{animation:paper-ink-draw var(--ink-duration) cubic-bezier(.16,.72,.31,1) both}
+ .paper-animation-ready .paper-photo-shot.paper-in-view .shot-label{animation:paper-caption-in .36s ease-out .12s both}
+}
+@keyframes paper-ink-draw{from{transform:rotate(-1.2deg) scaleX(0)}to{transform:rotate(-1.2deg) scaleX(1)}}
+@keyframes paper-caption-in{from{opacity:.2;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}

@@ -1,0 +1,40 @@
+/* The Featured Work train follows the project numbers between the image and notes. */
+.route-connected .feature-sequence{position:relative;--route-pad:0rem;--route-gap:6.6rem;padding-inline:var(--route-pad)}
+.route-connected .feature+.feature{margin-top:var(--route-gap)}
+.project-route-layer[hidden],.project-progress-rail[hidden]{display:none!important}
+.project-route-layer{position:absolute;inset:0;pointer-events:none;contain:layout paint;z-index:1;color:var(--accent)}
+.project-route-svg{width:100%;height:100%;display:block;overflow:visible}
+.project-route-svg .route-bed,.project-route-svg .route-ink{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.route-bed{stroke:var(--rule);stroke-width:1.4}.route-ink{stroke:var(--accent);stroke-width:2}
+.route-stations a{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;pointer-events:auto;min-width:1.5rem;height:1.5rem;line-height:1;background:var(--paper);border:1px solid var(--rule);border-radius:50%;color:var(--accent);font:700 .67rem/1 var(--mono);text-decoration:none}
+.route-stations a:hover,.route-stations a[aria-current]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.route-connected .project-text>.eyebrow>span{display:none}
+.project-progress-rail{display:none}
+@media(min-width:39.001rem){
+ .route-connected .feature{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:max(2rem,4vw)}
+ .route-connected .feature:nth-of-type(even){grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
+}
+@media(max-width:47rem){
+ .route-connected .feature-sequence{--route-gap:5.1rem}
+ .route-stations a{min-width:1.16rem;height:1.16rem;font-size:.56rem}
+ .route-train{transform:scale(.74)}
+ .project-progress-rail{position:sticky;top:0;display:grid;gap:.26rem;padding:.42rem 0 .4rem;border-block:1px solid var(--rule);background:var(--paper);box-shadow:0 .15rem .4rem #22231e12;font:700 .69rem/1.2 var(--mono);z-index:2}
+ .rail-compact{display:flex;justify-content:space-between;color:var(--accent)}
+ .rail-track{height:2px;background:var(--rule)}
+ .rail-track span{display:block;height:100%;background:var(--accent);transform:scaleX(var(--work-progress,0));transform-origin:left}
+ .feature{scroll-margin-top:2.35rem}
+}
+@media(max-width:39rem){
+ .route-connected .feature-sequence{--route-pad:1.28rem}
+}
+/* Desktop keeps the center-track typography; only phone copy follows the outer rail. */
+@media(min-width:39.001rem){
+ .route-connected .feature:nth-of-type(even) .project-text>.eyebrow,.route-connected .feature:nth-of-type(even) .project-text>h3{text-align:right}
+}
+@media(max-width:39rem){
+ .route-connected .feature:nth-of-type(odd) .project-text{text-align:right}
+ .route-connected .feature:nth-of-type(odd) .project-text>p{margin-inline-start:auto}
+ .route-connected .feature:nth-of-type(odd) .project-text>.links{justify-content:flex-end}
+ .route-connected .feature:nth-of-type(even) .project-text{text-align:left}
+ .route-connected .feature:nth-of-type(even) .project-text>.links{justify-content:flex-start}
+}

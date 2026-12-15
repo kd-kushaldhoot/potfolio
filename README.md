@@ -1,84 +1,54 @@
-# Kushal Dhoot - 3D Interactive Cyberdeck Portfolio
+# Kushal Dhoot | Portfolio
 
-Welcome to the **3D Cyberdeck Console** — an immersive, futuristic developer portfolio built for **Kushal Dhoot (B.Tech CSE - AI/ML specialized)**. This portfolio transforms the traditional personal website into a high-fidelity cybernetic terminal console combining WebGL 3D graphics, real-time keyboard audio synthesis, and interactive command interfaces.
+**Version 2.0.0: Professional paper portfolio**
 
----
+A portfolio of work by Kushal Dhoot, a B.Tech Computer Science and Engineering student specialising in AI and ML at GITAM University, Visakhapatnam.
 
-## 🚀 Key Visual & Interactive Features
+**[View the portfolio](https://kd-kushaldhoot.github.io/potfolio/)**
 
-### 1. Zero-Allocation Web3D Constellation Backdrop
-The background features an optimized, lightweight **Three.js Web3D engine** that runs completely lag-free:
-*   **Hero Particle Cloud**: 120 glow-textured particles drifting through a 3D coordinate space. Connecting lines are drawn dynamically between adjacent nodes, forming a living constellation network.
-*   **Zero-Allocation Updates**: Line segment arrays and colors are pre-allocated at startup, completely eliminating memory allocation pauses and preventing WebGL context crashes.
-*   **Parallax & Depth Zoom**: Moving the mouse tilts the camera rotation vector, while scrolling the page flies the camera deeper through the Z-axis of the particle cloud.
-*   **sin/cos Wave Torus Knot**: A floating wireframe torus knot core rotates and morphs its vertices dynamically based on time-based sinusoidal waves.
+## Selected work
 
-### 2. Fully Interactive Command Terminal
-The Diagnostics panel in the Hero section is a **fully functional, interactive command line prompt**. Type commands to trigger custom protocols:
-*   `help` - Lists all available diagnostics commands.
-*   `skills` - Runs a simulated look-up showing Kushal's languages and frameworks.
-*   `projects` - Queries development logs of all key projects (SUNDAY AI, Modi Mario, Chaos Ball, Aqua AI, QR System).
-*   `theme [cyan|green|purple|pink]` - Remaps the accent color of the website and recolors the Three.js WebGL canvas instantly.
-*   `hack` - Initiates a mock cybersecurity bypass sequence with alarms, screen glitches, and flashing hex code readouts.
-*   `beat` - Plays a custom synthesized cyberpunk drum machine loop and pitch-bend drop (Web Audio synthesis).
-*   `matrix` - Streams falling green digital rain down the console screen with rapid keystroke clicks.
-*   `glitch` - Disrupts the deck temporarily with full-screen distortion, alarm sounds, and resets the theme colors.
-*   `system` - Queries hardware specs (CPU, memory, graphics engine).
-*   `skuba` - Summons the bubbles scuba cat video from the local `memes/` folder (playing video audio) with real-time green screen removal for 5s.
-*   `oiia` - Summons the spinning cat video from the local `memes/` folder (playing video audio) with real-time green screen removal. Loops indefinitely until stopped by typing `oiia stop`. Plays synchronized page-pulsing beat animations while active.
-*   `clear` - Wipes the terminal logs buffer.
+| Project | What it is |
+| --- | --- |
+| **Sunday AI** | A Windows desktop assistant with voice and text commands. |
+| **Novi Search** | A self-hosted search interface with a React front end and a local SearXNG backend. |
+| **Chaos Ball** | A 20-level team platformer built around gravity and moving obstacles. |
+| **Motion Slice** | A browser game that uses a phone as a motion controller. |
 
-### 3. Programmatic Web Audio Synthesizer (Zero Assets)
-Generates retro-futuristic sound effects programmatically using the browser's built-in **Web Audio API**:
-*   **Keystroke Ticks**: Typing in the prompt plays sharp, microscopic frequency ticks.
-*   **Hover Plucks**: Hovering over links, bento tiles, or cards plays loud, clean, high-frequency plucks.
-*   **Alarms & Alerts**: Hacks and glitches play repetitive sawtooth alarm sweeps.
-*   **Synthesized Beat & Drop**: The `beat` command plays a 16-step rhythmic sequence consisting of bass drum kicks, bandpass-filtered noise snares, lead plucks, and a pitch-bend sub-bass drop.
+The homepage includes expanded build notes, project categories, a skills overview, and direct résumé and email links. The previous interactive Cyberdeck remains available from the footer.
 
-### 4. HUD Navigation Controls
-The navbar features dual-mode cyberdeck control toggle switches:
-*   **SOUND button**: Toggle audio feedback ON/OFF (defaults to OFF).
-*   **AUTO_LOG toggle switch**: A sleek, sliding switch to pause/resume the background diagnostic log stream in the terminal.
+## Run locally
 
----
+Open `index.html` directly, use VS Code Live Server, or start a local server from this folder:
 
-## 🛠️ Technology Stack
-1.  **3D Graphics**: Three.js WebGL Core (served fully locally).
-2.  **Sound Generation**: HTML5 Web Audio API (oscillators, filters, audio buffers).
-3.  **Styling**: Vanilla CSS3 (cyber HUD, grid overlays, glassmorphic bento blocks).
-4.  **Logic**: HTML5, Vanilla JavaScript ES6.
-
----
-
-## 📂 Project Structure
-```
-PTT/
-├── index.html          # Main landing portfolio cyberdeck console
-├── style.css           # Core styling sheets, animations, glassmorphism
-├── script.js          # Interactive prompt parser, Web Audio synthesizer
-├── three-bg.js         # Three.js 3D backdrop engine & resize handlers
-├── three.min.js        # Local Three.js library copy (100% offline support)
-├── AQUA_AI.png         # Aqua AI screenshot asset
-├── sunday_ai_screenshot.png # Sunday AI screenshot asset
-├── chaos_ball_screenshot.png # Chaos Ball screenshot asset
-├── qr_system_screenshot.png # QR entry system screenshot asset
-├── modi.png            # Modi Mario sprite screenshot asset
-└── projects/           # Subcategory project folders
-    ├── index.html      # Projects main index page
-    ├── python.html     # Python category page
-    ├── web.html        # Web category page
-    ├── java.html       # Java category page
-    ├── c.html          # C category page
-    └── unity.html      # Unity category page
+```sh
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
----
+Then open `http://127.0.0.1:8000/`. No install or build step is required to preview the checked-in site.
 
-## 💻 Running Locally
-The portfolio runs 100% offline.
-1.  **File System**: Double-click `index.html` to open it directly (`file://` protocol).
-2.  **Dev Server**: Run a lightweight local server:
-    ```bash
-    python -m http.server 8000
-    ```
-    Then open **[http://localhost:8000](http://localhost:8000)** in your browser.
+## Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Main paper-style portfolio |
+| `projects/` | Project directory and category pages |
+| `assets/css/` | Editable style modules and their generated bundles |
+| `assets/js/` | Mobile navigation, scroll-linked train, paper effects, and video playback |
+| `assets/fonts/` | Local typefaces and font licenses |
+| `assets/images/` | Project images, responsive WebP copies, and paper texture |
+| `assets/video/` | Motion Slice demo |
+| `assets/documents/` | Résumé PDF |
+| `archive/cyberdeck/` | Original interactive portfolio and its supporting files |
+| `tools/` | CSS bundling and offline path checks |
+
+## Make changes
+
+- Edit the individual styles under `assets/css/`, then regenerate the bundles with `python tools/build_styles.py`.
+- Keep links relative so they work when opened as files and under the GitHub Pages repository path.
+- Run `python tools/check_paths.py` before committing. It checks local links, page anchors, styles, and responsive image paths.
+- To update the résumé, replace `assets/documents/kushal-dhoot-resume.pdf`.
+
+## Performance and accessibility
+
+The paper version uses responsive WebP images, local fonts, and consolidated stylesheets. The animation avoids doing work when the train is offscreen. The paper effects respect reduced-motion settings, and the Motion Slice preview provides playback controls.

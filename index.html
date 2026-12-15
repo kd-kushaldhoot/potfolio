@@ -1,454 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kushal Dhoot | Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3.6">
-<script>
-  window.onerror = function(message, source, lineno, colno, error) {
-    const errorMsg = `[JS Error] ${message} at ${source}:${lineno}:${colno}`;
-    console.error(errorMsg);
-    const errDiv = document.createElement('div');
-    errDiv.style.position = 'fixed';
-    errDiv.style.bottom = '10px';
-    errDiv.style.left = '10px';
-    errDiv.style.background = 'rgba(255, 0, 0, 0.9)';
-    errDiv.style.color = '#fff';
-    errDiv.style.padding = '12px 18px';
-    errDiv.style.zIndex = '999999';
-    errDiv.style.fontFamily = 'monospace';
-    errDiv.style.fontSize = '12px';
-    errDiv.style.borderRadius = '4px';
-    errDiv.style.border = '1px solid #ff5f56';
-    errDiv.style.boxShadow = '0 0 20px rgba(255, 0, 0, 0.4)';
-    errDiv.textContent = errorMsg;
-    document.body.appendChild(errDiv);
-  };
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kushal Dhoot, a CSE (AI/ML) student at GITAM. Selected projects in desktop AI, search, games, and web development.">
+<meta name="theme-color" content="#faf7ef">
+<title>Kushal Dhoot — Selected Work</title>
+<link rel="icon" href="assets/icons/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/PinyonScript.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/home.bundle.css">
+<script src="assets/js/motion-preview.js" defer></script>
+<script src="assets/js/navigation.js" defer></script>
+<script src="assets/js/project-route.js" defer></script>
+<script src="assets/js/paper-effects.js" defer></script>
+
 </head>
 <body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-header wrap">
+<a class="brand" href="index.html" aria-label="Kushal Dhoot home"><span class="mark" aria-hidden="true">KD</span><span>Kushal Dhoot</span></a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
 
-<div id="canvas-container"></div>
-<canvas id="matrix-canvas"></canvas>
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cr"></div>
-
-<!-- HUD OVERLAYS -->
-<div class="hud-grid-overlay"></div>
-<div class="hud-scanlines"></div>
-
-<div class="hud-sidebar-left">
-  <div class="hud-line"></div>
-  <span class="hud-vertical-text">SYSTEM.SYS_DECK_V2.0</span>
+</header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="recruiter-shortcuts" role="group" aria-label="Recruiter shortcuts"><a class="resume-link" href="assets/documents/kushal-dhoot-resume.pdf" download="Kushal-Dhoot-Resume.pdf" aria-label="Download resume PDF">Résumé <span aria-hidden="true">PDF ↓</span></a><a class="line-link email-link" href="mailto:kushaldhoot7dec@gmail.com">Email <span aria-hidden="true">↗</span></a></div>
+<div class="hero-main"><div class="eyebrow hero-kicker"><span class="dot" aria-hidden="true"></span> PORTFOLIO <span>/</span> VISAKHAPATNAM, INDIA</div>
+<h1 id="hero-title">Kushal<br>Dhoot<span>.</span></h1>
+<p class="hero-intro">I study AI &amp; ML and build things I want to use: desktop tools, private search, and games you play with your phone.</p>
+<div class="hero-links"><a class="button" href="#work">See my work <span aria-hidden="true">↓</span></a><a class="line-link" href="https://github.com/kd-kushaldhoot">GitHub <span aria-hidden="true">↗</span></a></div></div>
+<aside class="side-note" aria-label="At a glance"><p class="eyebrow">FIELD NOTES <span>01 / 03</span></p><dl><div><dt>Studying</dt><dd>B.Tech CSE (AI/ML)</dd></div><div><dt>Based at</dt><dd>GITAM, Visakhapatnam</dd></div><div><dt>Graduating</dt><dd>2028</dd></div></dl><p class="note">Open to internships and project collaborations.</p></aside>
+</section>
+<section id="work" class="wrap work" aria-labelledby="work-title">
+<div class="section-head"><p class="eyebrow"><span>01 /</span> THE PORTFOLIO</p><h2 id="work-title" class="paper-underline"><span class="paper-ink-target">Selected work.</span></h2><p>Four builds, from a desktop assistant to a phone-controlled game.</p><p class="project-directory-link"><a class="line-link" href="#categories">Browse project categories <span aria-hidden="true">↗</span></a></p></div>
+<div class="feature-review-layout route-connected" id="feature-review-layout">
+<aside class="project-progress-rail" id="project-progress-rail" aria-label="Selected work progress">
+<div class="rail-track" aria-hidden="true"><span></span></div>
+<div class="rail-compact"><span>SELECTED WORK</span><span><span id="rail-current">01</span> / 04</span></div>
+</aside>
+<div class="feature-sequence" id="feature-sequence">
+<div class="project-route-layer" id="project-route-layer" hidden>
+<svg class="project-route-svg" aria-hidden="true"><path class="route-bed"></path><path class="route-ink"></path><g class="route-vehicle"><g class="route-train"><path d="M-12 2v-8h5v-3h-6v-2h9v8h6v-4h3v4h4v5h3v3h-25V2h1z" fill="currentColor"></path><path d="M-10-4h3v4h-3zM2-9h5v2H2z" fill="var(--paper)"></path><circle cx="-8" cy="6" r="2.5" fill="currentColor" stroke="var(--paper)" stroke-width=".75"></circle><circle cx="6" cy="6" r="2.5" fill="currentColor" stroke="var(--paper)" stroke-width=".75"></circle><path d="M-15 10h28" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"></path></g></g></svg>
+<nav class="route-stations" aria-label="Featured project stops"><a href="#sunday" aria-label="Stop 1: Sunday AI">01</a><a href="#novi" aria-label="Stop 2: Novi Search">02</a><a href="#chaos" aria-label="Stop 3: Chaos Ball">03</a><a href="#motion" aria-label="Stop 4: Motion Slice">04</a></nav></div>
+<article class="feature sunday" id="sunday" aria-labelledby="sunday-title">
+<div class="shot paper-photo-shot"><div class="shot-label"><span>FIG. 01</span><span>Sunday AI</span><span>SCREENSHOT</span></div><div class="paper-mount"><img src="assets/images/web/sunday-ai-640.webp" alt="Sunday AI desktop interface" loading="lazy" decoding="async" width="1269" height="917" srcset="assets/images/web/sunday-ai-320.webp 320w, assets/images/web/sunday-ai-640.webp 640w, assets/images/web/sunday-ai-1200.webp 1200w" sizes="(max-width: 624px) calc(100vw - 70px), (max-width: 1080px) 53vw, 680px"></div></div>
+<div class="project-text"><p class="eyebrow"><span>01 /</span> Desktop assistant</p><h3 id="sunday-title">Sunday AI</h3><p class="lead">A Windows assistant you can talk to.</p><p>I built Sunday to handle everyday PC tasks from one place. It takes voice or text commands, can read the screen, and can work with files and desktop apps.</p><p>The project is still in active development. The source and releases are available if you want to see what’s working today.</p><p class="stack">Python · Gemini API · Windows</p><div class="links"><a href="https://github.com/kd-kushaldhoot/ai_assistant">Source code <span aria-hidden="true">↗</span></a><a href="https://github.com/kd-kushaldhoot/ai_assistant/releases">Releases <span aria-hidden="true">↗</span></a></div><div class="build-note"><strong class="build-note-title">Build note: Handling API errors</strong><p>Sunday separates three types of API failure so it can tell you what went wrong instead of treating every failed request the same.</p></div>
 </div>
-<div class="hud-sidebar-right">
-  <span class="hud-vertical-text">CSE.AI_ML.SPECIALIST</span>
-  <div class="hud-line"></div>
+</article>
+<article class="feature novi" id="novi" aria-labelledby="novi-title">
+<div class="shot paper-photo-shot"><div class="shot-label"><span>FIG. 02</span><span>Novi Search</span><span>SCREENSHOT</span></div><div class="paper-mount"><img src="assets/images/web/novi-search-640.webp" alt="Novi Search interface" loading="lazy" decoding="async" width="1024" height="517" srcset="assets/images/web/novi-search-320.webp 320w, assets/images/web/novi-search-640.webp 640w, assets/images/web/novi-search-1200.webp 1024w" sizes="(max-width: 624px) calc(100vw - 70px), (max-width: 1080px) 53vw, 680px"></div></div>
+<div class="project-text"><p class="eyebrow"><span>02 /</span> Self-hosted search</p><h3 id="novi-title">Novi Search</h3><p class="lead">A search front end that runs on your own machine.</p><p>Novi puts a React interface on top of a local SearXNG backend. It brings results together from multiple engines and keeps history and bookmarks local.</p><p>I packaged the search backend with Docker so it can be run without relying on a hosted Novi service.</p><p class="stack">React · Vite · Docker · SearXNG</p><div class="links"><a href="https://github.com/kd-kushaldhoot/novi-SEARCH_ENGINE">Source code <span aria-hidden="true">↗</span></a><a href="projects/searchengine.html">Project notes <span aria-hidden="true">↗</span></a></div><div class="build-note"><strong class="build-note-title">Build note: Keeping the search engine separate</strong><p>Novi uses React for the interface and a Docker-hosted SearXNG backend for search. History and bookmarks are kept locally.</p></div>
 </div>
-
-<nav>
-  <div class="nav-logo">KD</div>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <div class="nav-hud-controls">
-    <div class="hud-toggle-container">
-      <span class="hud-toggle-label">FUN_MODE</span>
-      <label class="hud-switch">
-        <input type="checkbox" id="log-toggle" checked>
-        <span class="hud-slider"></span>
-      </label>
-    </div>
-    <button class="hud-audio-btn" id="audio-toggle" title="Toggle audio sound effects">// SOUND: OFF</button>
-  </div>
-  <button class="nav-hamburger" id="nav-hamburger" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<div class="mobile-menu" id="mobile-menu">
-  <a href="#about">About</a>
-  <a href="#skills">Skills</a>
-  <a href="#projects">Projects</a>
-  <a href="#contact">Contact</a>
+</article>
+<article class="feature chaos" id="chaos" aria-labelledby="chaos-title">
+<div class="shot paper-photo-shot"><div class="shot-label"><span>FIG. 03</span><span>Chaos Ball</span><span>SCREENSHOT</span></div><div class="paper-mount"><img src="assets/images/web/chaos-ball-640.webp" alt="A playable Chaos Ball level with platforms and obstacles" loading="lazy" decoding="async" width="1047" height="586" srcset="assets/images/web/chaos-ball-320.webp 320w, assets/images/web/chaos-ball-640.webp 640w, assets/images/web/chaos-ball-1200.webp 1047w" sizes="(max-width: 624px) calc(100vw - 70px), (max-width: 1080px) 53vw, 680px"></div></div>
+<div class="project-text"><p class="eyebrow"><span>03 /</span> Team game project</p><h3 id="chaos-title">Chaos Ball</h3><p class="lead">Twenty levels built around one idea: gravity can change the puzzle.</p><p>Our four-person team built a platformer with gravity-based puzzles, spike traps, moving platforms, and spinners.</p><p>Built with Pavaan Swaroop, Ayush, and Pratyush.</p><p class="stack">Python · Pygame</p><div class="links"><a href="https://github.com/pavswap/vibeAhhhGame">Source code <span aria-hidden="true">↗</span></a><a href="https://github.com/pavswap/vibeAhhhGame/releases">Get the game <span aria-hidden="true">↗</span></a></div><div class="build-note"><strong class="build-note-title">Build note: Getting the game onto Android</strong><p>Android packaging blocked the original Pygame build. The team ported the Android version to Kotlin and LibGDX and kept a Windows build.</p></div>
 </div>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-grid">
-    <div class="hero-content">
-      <div class="hero-tag"><span>// </span>B.Tech CSE · AI/ML · GITAM University · 2024–2028</div>
-      <h1 class="hero-name" data-text="KUSHAL DHOOT">KUSHAL <span class="accent">DHOOT</span></h1>
-      <div class="typewriter-wrap"><span class="prefix">&gt; </span><span id="typewriter"></span><span class="blink">_</span></div>
-      <p class="hero-desc">I build stuff to make something new/cool and also to learn new things. Sunday AI for Windows is under active development.</p>
-      <div class="hero-btns">
-        <a href="#projects" class="btn-primary">View Projects</a>
-        <a href="#contact" class="btn-sec">Contact Me</a>
-      </div>
-    </div>
-
-    <div class="hero-terminal reveal">
-      <div class="term-header">
-        <span class="term-dot"></span>
-        <span class="term-dot"></span>
-        <span class="term-dot"></span>
-        <span class="term-title">guest@dhoot-deck:~</span>
-      </div>
-      <div class="term-body" id="term-logs">
-        <div class="term-row"><span class="term-time">[12:00:00]</span> INITIALIZING CYBERDECK_V2.5...</div>
-        <div class="term-row"><span class="term-time">[12:00:01]</span> LOADING THREEJS CORE BACKDROP...</div>
-        <div class="term-row"><span class="term-time">[12:00:02]</span> SYSTEM INTEGRATION: NOMINAL</div>
-        <div class="term-row"><span class="term-time">[12:00:03]</span> WELCOME AGENT: KUSHAL DHOOT</div>
-        <div class="term-row" style="color:var(--yellow)">// TYPE 'help' FOR INTERACTIVE COMMANDS</div>
-      </div>
-      <div class="term-input-row">
-        <span class="term-prompt">guest@dhoot-deck:~$</span>
-        <input type="text" id="term-input" autocomplete="off" placeholder="type here..." />
-      </div>
-    </div>
-  </div>
-  <div class="hero-stats">
-    <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Projects</span></div>
-    <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Languages</span></div>
-    <div class="stat"><span class="stat-num">2024</span><span class="stat-label">Since</span></div>
-  </div>
-  <div class="scroll-ind"><div class="scroll-line"></div>scroll down</div>
+</article>
+<article class="feature motion" id="motion" aria-labelledby="motion-title"><div class="shot"><div class="shot-label"><span>FIG. 04</span><span>Motion Slice</span><span>GAMEPLAY</span></div><div class="motion-player"><video width="848" height="478" controls playsinline muted preload="none" loading="lazy" poster="assets/images/web/motion-slice-640.webp" aria-label="Motion Slice gameplay demo"><source src="assets/video/motion-slice.mp4" type="video/mp4"><a href="assets/video/motion-slice.mp4">Download the demo</a></video><button type="button" class="motion-play" hidden aria-label="Play Motion Slice gameplay"><span aria-hidden="true">▶</span> Play demo</button></div></div><div class="project-text"><p class="eyebrow"><span>04 /</span> WebGL game</p><h3 id="motion-title">Motion Slice</h3><p class="lead">Your phone is the sword.</p><p>I built a browser game where your phone becomes a sword controller. The phone streams orientation data over WebSockets at 30 Hz, and the desktop browser animates a 3D blade you can swing to slice fruit.</p><p class="stack">Node.js · WebSockets · Three.js</p><div class="links"><a href="projects/node_three.html">Project notes <span aria-hidden="true">↗</span></a></div><div class="build-note"><strong class="build-note-title">Build note: Smoothing a swing</strong><p>The phone sends orientation updates at 30 Hz. The browser interpolates between updates so the 3D sword does not jump from pose to pose.</p></div>
+</div></article>
+</div></div>
+<aside class="final-ticket" aria-labelledby="final-ticket-title">
+<div class="ticket-main"><p class="eyebrow"><span>EXIT TICKET /</span> SELECTED WORK</p><h3 id="final-ticket-title">End of the line.</h3><p>Four more projects are waiting just off this route.</p><a href="#other-projects" class="line-link">See the other projects <span aria-hidden="true">↓</span></a></div>
+<div class="ticket-stub" aria-label="Final stop 04, Motion Slice"><span>FINAL STOP</span><strong>04</strong><span>MOTION SLICE</span></div></aside>
+<div class="archive-head" id="other-projects"><p class="eyebrow"><span>02 /</span> THE INDEX</p><h2 class="paper-underline"><span class="paper-ink-target">Other projects.</span></h2></div>
+<article class="archive-row" id="project-05"><details class="project-disclosure"><summary><span class="index">05</span><span class="archive-title"><span>QR Entry / Exit</span><span class="stack">Java · ZXing · Webcam</span></span><span class="archive-preview"><img src="assets/images/web/qr-entry-exit-320.webp" alt="QR Entry / Exit project preview" loading="lazy" width="1316" height="922"><span class="archive-open" aria-hidden="true"></span></span></summary><div class="archive-details"><p>A Java desktop tool for QR-based check-in and check-out. It timestamps each scan, updates the live occupancy total, and keeps a daily activity log. Built with Pavaan Swaroop and Pratyush.</p><div class="links"><a href="projects/java.html">Category <span aria-hidden="true">↗</span></a><a href="https://github.com/kd-kushaldhoot/QR-ENTERY-EXIR-SYSTEM/tree/main">Source code <span aria-hidden="true">↗</span></a></div></div></details></article>
+<article class="archive-row" id="project-06"><details class="project-disclosure"><summary><span class="index">06</span><span class="archive-title"><span>Aqua AI</span><span class="stack">HTML · CSS · JavaScript</span></span><span class="archive-preview"><img src="assets/images/web/aqua-ai-320.webp" alt="Aqua AI project preview" loading="lazy" width="1900" height="969"><span class="archive-open" aria-hidden="true"></span></span></summary><div class="archive-details"><p>A responsive front-end prototype for an aquaculture-themed AI interface. I built the layout and interactions with vanilla HTML, CSS, and JavaScript.</p><div class="links"><a href="projects/web.html">Category <span aria-hidden="true">↗</span></a><a href="https://kd071206.github.io/AQUA_AI-/">Live site <span aria-hidden="true">↗</span></a><a href="https://github.com/kd071206/AQUA_AI">Source code <span aria-hidden="true">↗</span></a></div></div></details></article>
+<article class="archive-row" id="project-07"><details class="project-disclosure"><summary><span class="index">07</span><span class="archive-title"><span>Modi Mario</span><span class="stack">Unity · C#</span></span><span class="archive-preview"><img src="assets/images/web/modi-mario-320.webp" alt="Modi Mario project preview" loading="lazy" width="1280" height="963"><span class="archive-open" aria-hidden="true"></span></span></summary><div class="archive-details"><p>A satirical 2D platformer with hand-built levels, custom sprites, and collision logic. Built from scratch in Unity.</p><div class="links"><a href="projects/unity.html">Category <span aria-hidden="true">↗</span></a><a href="https://github.com/kd-kushaldhoot">GitHub profile <span aria-hidden="true">↗</span></a></div></div></details></article>
+<article class="archive-row" id="project-08"><details class="project-disclosure"><summary><span class="index">08</span><span class="archive-title"><span>Banking System</span><span class="stack">C · Linked lists</span></span><span class="archive-preview"><img src="assets/images/banking-preview.svg" alt="Illustration of the Banking System terminal menu" loading="lazy"><span class="archive-open" aria-hidden="true"></span></span></summary><div class="archive-details"><p>A command-line project that uses linked lists to manage accounts. The menu supports account creation, deposits, withdrawals, and transaction history.</p><div class="links"><a href="projects/c.html">Category <span aria-hidden="true">↗</span></a><a href="https://github.com/kd-kushaldhoot">GitHub profile <span aria-hidden="true">↗</span></a></div></div></details></article>
+<section id="categories" class="home-categories" aria-labelledby="categories-title">
+<div class="archive-head"><p class="eyebrow"><span>03 /</span> BROWSE BY TECHNOLOGY</p><h2 id="categories-title" class="paper-underline"><span class="paper-ink-target">Project categories.</span></h2><p>Pick a category to see the projects inside.</p></div>
+<ul class="catalog-grid home-category-grid"><li><a class="catalog-card" href="projects/searchengine.html"><img src="assets/images/web/novi-search-640.webp" alt="" loading="lazy" width="1024" height="517" srcset="assets/images/web/novi-search-320.webp 320w, assets/images/web/novi-search-640.webp 640w, assets/images/web/novi-search-1200.webp 1024w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>01 /</span> 1 PROJECT</p><h3>Search engine <span aria-hidden="true">↗</span></h3><p>Self-hosted search and local-first tooling.</p></div></a></li>
+<li><a class="catalog-card" href="projects/npm.html"><img src="assets/images/web/novi-search-640.webp" alt="" loading="lazy" width="1024" height="517" srcset="assets/images/web/novi-search-320.webp 320w, assets/images/web/novi-search-640.webp 640w, assets/images/web/novi-search-1200.webp 1024w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>02 /</span> 2 PROJECTS</p><h3>NPM projects <span aria-hidden="true">↗</span></h3><p>Applications built with the Node.js ecosystem.</p></div></a></li>
+<li><a class="catalog-card" href="projects/node_three.html"><img src="assets/images/web/motion-slice-640.webp" alt="" loading="lazy" width="848" height="478" srcset="assets/images/web/motion-slice-320.webp 320w, assets/images/web/motion-slice-640.webp 640w, assets/images/web/motion-slice-1200.webp 848w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>03 /</span> 1 PROJECT</p><h3>Node.js / Three.js <span aria-hidden="true">↗</span></h3><p>WebSockets and 3D browser experiences.</p></div></a></li>
+<li><a class="catalog-card" href="projects/python.html"><img src="assets/images/web/sunday-ai-640.webp" alt="" loading="lazy" width="1269" height="917" srcset="assets/images/web/sunday-ai-320.webp 320w, assets/images/web/sunday-ai-640.webp 640w, assets/images/web/sunday-ai-1200.webp 1200w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>04 /</span> 2 PROJECTS</p><h3>Python <span aria-hidden="true">↗</span></h3><p>Desktop AI, game mechanics, and automation.</p></div></a></li>
+<li><a class="catalog-card" href="projects/web.html"><img src="assets/images/web/aqua-ai-640.webp" alt="" loading="lazy" width="1900" height="969" srcset="assets/images/web/aqua-ai-320.webp 320w, assets/images/web/aqua-ai-640.webp 640w, assets/images/web/aqua-ai-1200.webp 1200w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>05 /</span> 1 PROJECT</p><h3>Web <span aria-hidden="true">↗</span></h3><p>Front-end interfaces built with browser-native tools.</p></div></a></li>
+<li><a class="catalog-card" href="projects/java.html"><img src="assets/images/web/qr-entry-exit-640.webp" alt="" loading="lazy" width="1316" height="922" srcset="assets/images/web/qr-entry-exit-320.webp 320w, assets/images/web/qr-entry-exit-640.webp 640w, assets/images/web/qr-entry-exit-1200.webp 1200w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>06 /</span> 1 PROJECT</p><h3>Java <span aria-hidden="true">↗</span></h3><p>A desktop tool for QR-based entry and exit.</p></div></a></li>
+<li><a class="catalog-card" href="projects/c.html"><img src="assets/images/banking-preview.svg" alt="" loading="lazy"><div class="catalog-card-copy"><p class="eyebrow"><span>07 /</span> 1 PROJECT</p><h3>C <span aria-hidden="true">↗</span></h3><p>Command-line programs and data structures.</p></div></a></li>
+<li><a class="catalog-card" href="projects/unity.html"><img src="assets/images/web/modi-mario-640.webp" alt="" loading="lazy" width="1280" height="963" srcset="assets/images/web/modi-mario-320.webp 320w, assets/images/web/modi-mario-640.webp 640w, assets/images/web/modi-mario-1200.webp 1200w" sizes="(max-width: 432px) calc(100vw - 34px), (max-width: 832px) 44vw, 30vw"><div class="catalog-card-copy"><p class="eyebrow"><span>08 /</span> 1 PROJECT</p><h3>Unity <span aria-hidden="true">↗</span></h3><p>2D gameplay, custom sprites, and level design.</p></div></a></li></ul>
 </section>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="sec-header reveal">
-    <span class="sec-num">01</span>
-    <h2 class="sec-title">About</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="about-grid">
-    <div class="about-text reveal">
-      <p class="fun-line"><strong>AAO THODA MAJJA KARRE</strong></p>
-      <p>Hey, I'm <strong>Kushal Dhoot</strong> — a B.Tech student in <strong>CSE (AI/ML)</strong> at GITAM University, Visakhapatnam. I started coding because I wanted to build things that didn't exist yet. Turns out, that's the only reason I need.</p>
-      <p>I build across the full stack — from <strong>20-level game engines in Python</strong> to <strong>AI desktop assistants</strong>, <strong>built my own private search engine</strong>, QR-based security systems in Java, and polished web tools. I care about making things that actually work and look good doing it.</p>
-      <p>Currently exploring <strong>AR/VR development</strong> and deepening my AI/ML foundations.</p>
-      <p>When I'm not coding, you can find me gaming, watching football, or planning my next project</p>
-    </div>
-    <div class="reveal">
-      <div class="about-info">
-        <div class="info-item"><div class="info-label">University</div><div class="info-val">GITAM · Vizag</div></div>
-        <div class="info-item"><div class="info-label">Branch</div><div class="info-val">CSE · AI/ML</div></div>
-        <div class="info-item"><div class="info-label">Batch</div><div class="info-val">2024 – 2028</div></div>
-        <div class="info-item"><div class="info-label">Location</div><div class="info-val">India</div></div>
-        <div class="info-item"><div class="info-label">Focus</div><div class="info-val">AI, Game Dev, AR/VR</div></div>
-        <div class="info-item"><div class="info-label">Status</div><div class="info-val" style="color:var(--green)">Open to Collabs</div></div>
-      </div>
-    </div>
-  </div>
 </section>
-
-<!-- SKILLS -->
-<section id="skills">
-  <div class="sec-header reveal">
-    <span class="sec-num">02</span>
-    <h2 class="sec-title">Technical Skills</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="skills-bento reveal">
-    <div class="skill-tile wide"><div class="skill-name">AI / ML</div></div>
-    <div class="skill-tile"><div class="skill-name">Unity</div></div>
-    <div class="skill-tile"><div class="skill-name">Game Dev</div></div>
-    <div class="skill-tile wide"><div class="skill-name">AR / VR</div></div>
-    <div class="skill-tile wide"><div class="skill-name">Python</div></div>
-    <div class="skill-tile"><div class="skill-name">Java</div></div>
-    <div class="skill-tile"><div class="skill-name">C</div></div>
-    <div class="skill-tile"><div class="skill-name">HTML &amp; CSS</div></div>
-    <div class="skill-tile"><div class="skill-name">JavaScript</div></div>
-    <div class="skill-tile"><div class="skill-name">Pygame</div></div>
-    <div class="skill-tile"><div class="skill-name">LibGDX</div></div>
-    <div class="skill-tile"><div class="skill-name">Kotlin</div></div>
-    <div class="skill-tile"><div class="skill-name">Git &amp; GitHub</div></div>
-    <div class="skill-tile"><div class="skill-name">Gemini API</div></div>
-    <div class="skill-tile"><div class="skill-name">SQL</div></div>
-    <div class="skill-tile"><div class="skill-name">Linux</div></div>
-    <div class="skill-tile"><div class="skill-name">DSA</div></div>
-    <div class="skill-tile"><div class="skill-name">Node.js</div></div>
-    <div class="skill-tile"><div class="skill-name">WebSockets</div></div>
-    <div class="skill-tile"><div class="skill-name">React</div></div>
-    <div class="skill-tile"><div class="skill-name">Vite</div></div>
-    <div class="skill-tile"><div class="skill-name">Docker</div></div>
-    <div class="skill-tile wide"><div class="skill-name">THREE.js</div></div>
-  </div>
+<section id="skills" class="skills wrap" aria-labelledby="skills-title">
+<div class="section-head skills-head"><p class="eyebrow"><span>04 /</span> THE TOOLBOX</p><h2 id="skills-title" class="paper-underline"><span class="paper-ink-target">Technical skills.</span></h2><p>The tools I use across projects, coursework, and experiments.</p></div>
+<div class="skill-grid">
+<article class="skill-card skill-ai"><p class="skill-number">01 /</p><h3>AI &amp; desktop</h3><p>From the Windows assistant to AI coursework.</p><ul aria-label="AI &amp; desktop skills"><li>AI / ML</li><li>Python</li><li>Gemini API</li></ul></article>
+<article class="skill-card skill-web"><p class="skill-number">02 /</p><h3>Web apps</h3><p>Tools for interfaces, live input, and browser projects.</p><ul aria-label="Web apps skills"><li>HTML &amp; CSS</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>Vite</li><li>WebSockets</li></ul></article>
+<article class="skill-card skill-games"><p class="skill-number">03 /</p><h3>Games &amp; 3D</h3><p>Platformers, phone-controlled games, and experiments in AR/VR.</p><ul aria-label="Games &amp; 3D skills"><li>Game Dev</li><li>Unity</li><li>C#</li><li>Pygame</li><li>LibGDX</li><li>Three.js</li><li>AR / VR</li></ul></article>
+<article class="skill-card skill-systems"><p class="skill-number">04 /</p><h3>Programming foundations</h3><p>Languages and concepts behind my desktop and coursework projects.</p><ul aria-label="Programming foundations skills"><li>Java</li><li>Kotlin</li><li>C</li><li>DSA</li><li>SQL</li></ul></article>
+<article class="skill-card skill-tools"><p class="skill-number">05 /</p><h3>Dev tools</h3><p>Version control, local environments, and self-hosted services.</p><ul aria-label="Dev tools skills"><li>Git &amp; GitHub</li><li>Linux</li><li>Docker</li></ul></article>
+</div>
 </section>
-
-<!-- PROJECT CATEGORIES -->
-<section id="project-categories">
-  <div class="sec-header reveal">
-    <span class="sec-num">03</span>
-    <h2 class="sec-title">Project Categories</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="category-grid reveal">
-    <a href="projects/searchengine.html" class="category-card">
-      <span class="category-tag">Search Engine</span>
-      <h3>Novi</h3>
-      <p>A private, self-hosted search engine interface.</p>
-    </a>
-    <a href="projects/npm.html" class="category-card">
-      <span class="category-tag">NPM Projects</span>
-      <h3>Novi &amp; Motion Slice</h3>
-      <p>Node and NPM-based full-stack applications.</p>
-    </a>
-    <a href="projects/node_three.html" class="category-card">
-      <span class="category-tag">Node.js / Three.js</span>
-      <h3>Motion Slice</h3>
-      <p>WebGL and WebSockets motion-controlled experiences.</p>
-    </a>
-    <a href="projects/python.html" class="category-card">
-      <span class="category-tag">Python</span>
-      <h3>Sunday AI + Chaos Ball</h3>
-      <p>Explore Python-powered AI and game projects, including the featured SUNDAY AI assistant.</p>
-    </a>
-    <a href="projects/web.html" class="category-card">
-      <span class="category-tag">Web</span>
-      <h3>Aqua AI Live Site</h3>
-      <p>View web projects built with HTML, CSS, and JavaScript, including your live Aqua AI website.</p>
-    </a>
-    <a href="projects/java.html" class="category-card">
-      <span class="category-tag">Java</span>
-      <h3>QR Login System</h3>
-      <p>Open the Java category to see secure desktop apps like your QR Entry / Exit System.</p>
-    </a>
-    <a href="projects/c.html" class="category-card">
-      <span class="category-tag">C</span>
-      <h3>Banking System</h3>
-      <p>Dive into C projects built with core data structures and system-level design.</p>
-    </a>
-    <a href="projects/unity.html" class="category-card">
-      <span class="category-tag">Unity</span>
-      <h3>Modi Mario</h3>
-      <p>Unity-built political platformer — play as PM Modi, dodge enemies, and reach the finish line.</p>
-    </a>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="sec-header reveal">
-    <span class="sec-num">04</span>
-    <h2 class="sec-title">Projects</h2>
-    <div class="sec-line"></div>
-  </div>
-
-  <!-- FEATURED: SUNDAY AI -->
-  <div class="featured-card reveal">
-    <div class="cd cd-tl"></div><div class="cd cd-tr"></div><div class="cd cd-bl"></div><div class="cd cd-br"></div>
-    <div class="feat-img-wrap">
-      <img src="sunday_ai_screenshot.png" alt="Sunday AI" onerror="this.style.display='none';document.getElementById('feat-fallback').style.display='flex'">
-      <div id="feat-fallback" style="display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:90px;background:linear-gradient(135deg,rgba(0,245,255,0.05),rgba(123,47,255,0.1))"></div>
-      <div class="feat-overlay"></div>
-    </div>
-    <div class="feat-body">
-      <div class="feat-badge"><div class="badge-dot"></div>Under Active Development</div>
-      <div class="feat-title">SUNDAY AI</div>
-      <div class="project-tags" style="margin-bottom:16px">
-        <span class="tag tag-ai">AI</span>
-        <span class="tag tag-py">Python</span>
-        <span class="tag tag-gem">Gemini API</span>
-        <span class="tag tag-cx">Windows</span>
-      </div>
-      <p class="feat-desc">SUNDAY is a full-featured Windows desktop AI assistant — it listens, speaks, and controls your entire PC. Powered by Google Gemini, it handles voice & text commands, automates tasks, reads your screen, finds flights, controls YouTube, and remembers your preferences. Think JARVIS, but real.</p>
-      <div class="feat-features">
-        <div class="feat-item">Voice + Text Input</div>
-        <div class="feat-item">PC Automation</div>
-        <div class="feat-item">Screen Analysis</div>
-        <div class="feat-item">Auto Memory</div>
-        <div class="feat-item">YouTube Control</div>
-        <div class="feat-item">Flight Finder</div>
-        <div class="feat-item">Dev Agent</div>
-        <div class="feat-item">File Management</div>
-      </div>
-      <div class="project-links">
-        <a href="https://github.com/kd-kushaldhoot/ai_assistant" target="_blank" class="proj-link">⬡ GitHub</a>
-        <a href="https://github.com/kd-kushaldhoot/ai_assistant/releases" target="_blank" class="proj-link g">⬇ Download</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="projects-grid">
-    <!-- NOVI SEARCH ENGINE -->
-    <div class="project-card reveal">
-      <img src="novi_screenshot.png" alt="Novi Search Engine" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(0,245,255,0.05),rgba(123,47,255,0.05))"></div>
-      <div class="project-body">
-        <div class="project-tags">
-          <span class="tag tag-web" style="color:#61dafb;border-color:rgba(97,218,251,.3)">React</span>
-          <span class="tag tag-java" style="color:#0db7ed;border-color:rgba(13,183,237,.3)">Docker</span>
-          <span class="tag tag-cx">SearXNG</span>
-        </div>
-        <div class="project-title">NOVI SEARCH ENGINE</div>
-        <p class="project-desc">A private, self-hosted search engine interface built with React and Vite. Novi aggregates results from Google, DuckDuckGo, and Bing via a local Docker-powered SearXNG backend, offering a modern, zero-tracking search experience with local history and bookmarks.</p>
-        <div class="project-links">
-          <a href="https://github.com/kd-kushaldhoot/novi-SEARCH_ENGINE" target="_blank" class="proj-link">⬡ GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- MOTION SLICE -->
-    <div class="project-card reveal">
-      <video src="motion slice .mp4" class="project-img" autoplay loop muted playsinline style="object-fit:cover"></video>
-      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(255,45,120,0.05),rgba(0,245,255,0.03))"></div>
-      <div class="project-body">
-        <div class="project-tags">
-          <span class="tag tag-py" style="color:#f7df1e;border-color:rgba(247,223,30,.3)">Node.js</span>
-          <span class="tag tag-web">WebSockets</span>
-          <span class="tag tag-cx">THREE.js</span>
-        </div>
-        <div class="project-title">MOTION SLICE</div>
-        <p class="project-desc">A full-stack WebGL motion-controlled game where your smartphone acts as a sword controller for a PC browser game. Utilizes high-frequency WebSockets to relay gyroscope sensor data at 30Hz, allowing you to slice 3D objects with physical swings of your phone.</p>
-        <div class="project-links">
-          <a href="https://github.com/kd-kushaldhoot" target="_blank" class="proj-link">⬡ GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- MODI MARIO -->
-    <div class="project-card reveal">
-      <img src="modi.png" alt="Modi Mario" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(255,153,0,0.1),rgba(19,136,8,0.07))"></div>
-      <div class="project-body">
-        <div class="project-tags">
-          <span class="tag tag-cx">Unity</span>
-          <span class="tag tag-cx">Game Dev</span>
-          <span class="tag tag-java" style="color:#a259ff;border-color:rgba(162,89,255,.3);background:rgba(162,89,255,.05)">C#</span>
-        </div>
-        <div class="project-title">MODI MARIO</div>
-        <p class="project-desc">India's PM goes 8-bit. A Mario-style Unity platformer where you play as Narendra Modi — jumping over Rahul Gandhi enemies, dodging political chaos, and racing across hand-crafted levels to reach Giorgia Meloni at the finish line. Custom sprites, collision logic, and level design built from scratch in Unity.</p>
-        <div class="project-links">
-          <a href="https://github.com/kd-kushaldhoot" target="_blank" class="proj-link">⬡ GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- CHAOS BALL -->
-    <div class="project-card reveal">
-      <img src="chaos_ball_screenshot.png" alt="Chaos Ball" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(0,245,255,0.05),rgba(123,47,255,0.05))"></div>
-      <div class="project-body">
-        <div class="project-tags"><span class="tag tag-py">Python</span><span class="tag tag-cx">Pygame</span><span class="tag tag-cx">Game Dev</span></div>
-        <div class="project-title">CHAOS BALL</div>
-        <p class="project-desc">A 20-level Python platformer with gravity mechanics, spike traps, spinners, and moving platforms. Every level is a handcrafted chaos puzzle built from scratch with Pygame — no engine, no shortcuts.</p>
-        <p class="project-dev">Developers - Kushal Dhoot - Pavaan Swaroop - Ayush - Pratyush</p>
-        <div class="project-links">
-          <a href="https://github.com/pavswap/vibeAhhhGame" target="_blank" class="proj-link">⬡ GitHub</a>
-          <a href="https://github.com/pavswap/vibeAhhhGame/releases" target="_blank" class="proj-link g">⬇ Download</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- AQUA AI -->
-    <div class="project-card reveal">
-      <img src="AQUA_AI.png" alt="AQUA AI" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(0,188,212,0.07),rgba(0,245,255,0.03))"></div>
-      <div class="project-body">
-        <div class="project-tags"><span class="tag tag-web">HTML</span><span class="tag tag-py" style="color:#f7df1e;border-color:rgba(247,223,30,.3)">JS</span><span class="tag tag-web" style="color:#264de4;border-color:rgba(38,77,228,.3)">CSS</span></div>
-        <div class="project-title">AQUA AI</div>
-        <p class="project-desc">A sleek, web-based AI interface crafted with pure HTML, CSS & JavaScript. Clean UX-focused design featuring smooth animations, fully responsive layout, and a polished frontend architecture.</p>
-        <div class="project-links">
-          <a href="https://github.com/kd071206/AQUA_AI" target="_blank" class="proj-link">⬡ Repo</a>
-          <a href="https://kd071206.github.io/AQUA_AI-/" target="_blank" class="proj-link v">Live Site</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- QR LOGIN -->
-    <div class="project-card reveal">
-      <img src="qr_system_screenshot.png" alt="QR System" class="project-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-      <div class="proj-placeholder" style="display:none;background:linear-gradient(135deg,rgba(123,47,255,0.07),rgba(255,45,120,0.03))"></div>
-      <div class="project-body">
-        <div class="project-tags"><span class="tag tag-java">Java</span><span class="tag tag-c">ZXing</span><span class="tag tag-cx">Webcam API</span></div>
-        <div class="project-title">QR ENTRY / EXIT SYSTEM</div>
-        <p class="project-desc">A real-time Java desktop app for QR-based secure access control. Scan to enter, scan again to exit. Tracks live occupancy, timestamps every scan, and logs daily activity with a full-featured GUI.</p>
-        <p class="project-dev">Developers - Kushal Dhoot - Pavaan Swaroop - Pratyush</p>
-        <div class="project-links">
-          <a href="https://github.com/kd-kushaldhoot/QR-ENTERY-EXIR-SYSTEM/tree/main" target="_blank" class="proj-link">⬡ GitHub</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- BANKING SYSTEM -->
-    <div class="project-card reveal">
-      <div class="proj-placeholder" style="background:linear-gradient(135deg,rgba(0,255,136,0.05),rgba(0,188,212,0.03))"></div>
-      <div class="project-body">
-        <div class="project-tags"><span class="tag tag-c">C</span><span class="tag tag-ai" style="color:var(--green);border-color:rgba(0,255,136,.3)">Linked List</span><span class="tag tag-c">DSA</span></div>
-        <div class="project-title">BANKING SYSTEM</div>
-        <p class="project-desc">A fully functional terminal banking system built in C using linked lists and core data structures. Supports account creation, deposits, withdrawals, and transaction history — all in raw C.</p>
-        <div class="project-links">
-          <a href="https://github.com/kd-kushaldhoot" target="_blank" class="proj-link">⬡ GitHub</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="sec-header reveal">
-    <span class="sec-num">05</span>
-    <h2 class="sec-title">Contact</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="contact-wrap">
-    <div class="contact-left reveal">
-      <h3>Let's Build<br><span>Something Sick</span></h3>
-      <p>Open to collaborations, project ideas, hackathons, and internships. If you've got a cool idea or just want to talk tech — hit me up.</p>
-      <div class="contact-items">
-        <a href="mailto:kushaldhoot7dec@gmail.com" class="contact-item">
-          <div class="contact-icon">@</div>
-          <div><div class="ci-label">Email</div><div class="ci-val">kushaldhoot7dec@gmail.com</div></div>
-        </a>
-        <a href="https://www.linkedin.com/in/kushal-dhoot-07dec" target="_blank" class="contact-item">
-          <div class="contact-icon">in</div>
-          <div><div class="ci-label">LinkedIn</div><div class="ci-val">kushal-dhoot-07dec</div></div>
-        </a>
-        <a href="https://github.com/kd-kushaldhoot" target="_blank" class="contact-item">
-          <div class="contact-icon">gh</div>
-          <div><div class="ci-label">GitHub</div><div class="ci-val">kd-kushaldhoot</div></div>
-        </a>
-      </div>
-    </div>
-    <div class="reveal">
-      <div class="socials-grid">
-        <a href="https://github.com/kd-kushaldhoot" target="_blank" class="social-card gh">
-          <span class="s-icon-text">GH</span><span class="s-label">GitHub</span>
-        </a>
-        <a href="https://www.linkedin.com/in/kushal-dhoot-07dec" target="_blank" class="social-card li">
-          <span class="s-icon-text">IN</span><span class="s-label">LinkedIn</span>
-        </a>
-        <a href="https://www.youtube.com/channel/UC8zRjKlsGAbe4zjJJ2AUpig" target="_blank" class="social-card yt">
-          <span class="s-icon-text">YT</span><span class="s-label">YouTube</span>
-        </a>
-        <a href="mailto:kushaldhoot7dec@gmail.com" class="social-card em">
-          <span class="s-icon-text">EMAIL ME</span>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="footer-logo">KUSHAL DHOOT</div>
-  <div class="footer-copy">© 2025 · B.TECH CSE AI/ML · GITAM</div>
-  <div class="footer-design">Designed & Built by KUSHAL DHOOT</div>
-</footer>
-
-<!-- CHROMACKEY MEME PLAYER ELEMENTS -->
-<video id="meme-video" style="display:none;" playsinline loop></video>
-<canvas id="meme-canvas" style="position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9999;pointer-events:none;max-width:80vw;max-height:80vh;display:none;filter:drop-shadow(0 0 30px rgba(0,245,255,0.4));"></canvas>
-
-<script src="three.min.js"></script>
-<script src="three-bg.js?v=3.6"></script>
-<script src="script.js?v=3.6"></script>
-</body>
-</html>
+<section id="about" class="about" aria-labelledby="about-title"><div class="wrap about-grid"><div><p class="eyebrow"><span>05 /</span> ABOUT</p><h2 id="about-title" class="paper-underline"><span class="paper-ink-target">A bit about me.</span></h2></div><div><p class="about-lead">I’m a B.Tech Computer Science student specialising in AI and ML at GITAM University, Visakhapatnam.</p><p>Most of my projects start with something I want to try myself: talking to my PC, running search locally, or using a phone as a game controller. Outside of code, I’m usually gaming or watching football.</p></div></div></section>
+</main>
+<footer id="contact" class="site-footer"><div class="wrap"><p class="eyebrow"><span>06 /</span> CONTACT</p><h2 class="paper-underline"><span class="paper-ink-target">Let’s talk.</span></h2><p>Internships, projects, or just a good conversation about games.</p><ul class="footer-links"><li><a href="mailto:kushaldhoot7dec@gmail.com">Email <span aria-hidden="true">↗</span></a></li><li><a href="https://www.linkedin.com/in/kushal-dhoot-07dec">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/kd-kushaldhoot">GitHub <span aria-hidden="true">↗</span></a></li></ul><div class="footer-bottom"><span>KUSHAL DHOOT / PORTFOLIO</span><a href="archive/cyberdeck/index.html">The original cyberdeck <span aria-hidden="true">↗</span></a></div></div></footer>
+</body></html>

@@ -1,0 +1,12 @@
+/* Paper portfolio mobile navigation. */
+.mobile-menu-toggle[hidden],.site-header nav[hidden]{display:none!important}
+.mobile-menu-toggle{border:1px solid var(--rule);background:var(--paper);color:var(--ink);padding:.44rem .64rem;cursor:pointer;font:700 .8rem/1.2 var(--mono);align-items:center;gap:.45rem}
+.menu-glyph{display:inline-grid;gap:.18rem}.menu-glyph i{display:block;width:1rem;height:1px;background:currentColor}
+.mobile-menu-toggle[aria-expanded=true]{color:var(--accent);border-color:var(--accent)}
+@media(max-width:39rem){
+ .site-header.menu-ready{position:relative;z-index:6;flex-wrap:nowrap}
+ .mobile-menu-toggle:not([hidden]){display:inline-flex}
+ .site-header.menu-ready nav:not([hidden]){position:absolute;top:100%;right:0;width:min(100%,16rem);display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;justify-items:stretch;align-items:stretch;gap:0;padding:0;border:1px solid var(--rule);border-top:2px solid var(--accent);background:var(--paper);box-shadow:0 .5rem 1.25rem #22231e29}
+ .site-header.menu-ready nav a{display:block;padding:.74rem .85rem;border-bottom:1px solid var(--rule)}
+ .site-header.menu-ready nav a:last-child{border-bottom:0}
+}

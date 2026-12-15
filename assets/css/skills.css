@@ -1,0 +1,21 @@
+/* Skills cards are independent of the legacy site's Fun Mode. */
+.skills{padding-block:clamp(2.8rem,6.5vw,5.5rem);border-top:1px solid var(--ink)}
+.skill-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.8rem}
+.skill-card{grid-column:span 4;min-width:0;display:flex;flex-direction:column;align-items:flex-start;min-height:13.5rem;padding:clamp(1rem,2vw,1.55rem);border:1px solid var(--rule);background:var(--soft)}
+.skill-card h3{font:400 clamp(1.6rem,3.2vw,2.6rem)/1.05 var(--serif);letter-spacing:-.05em;margin:.27em 0 .25em;overflow-wrap:anywhere}
+.skill-card>p:not(.skill-number){font-size:.92rem;color:var(--muted);max-width:33rem;margin-bottom:1rem;overflow-wrap:anywhere}
+.skill-card .skill-number{font:700 .77rem/1.4 var(--mono);color:var(--accent);letter-spacing:.06em}
+.skill-card ul{list-style:none;display:flex;gap:.38rem;flex-wrap:wrap;margin:auto 0 0;padding:0;max-width:100%}
+.skill-card li{font:700 .72rem/1.25 var(--mono);padding:.34rem .47rem;border:1px solid currentColor;border-radius:.12rem;overflow-wrap:anywhere}
+.skill-ai{grid-column:span 5;background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.skill-ai>p:not(.skill-number){color:#e0dbce}.skill-ai .skill-number{color:#f4a58d}
+.skill-web{grid-column:span 7;background:#e5e9df}.skill-games{background:#f0ded2}
+@media(max-width:53rem){.skill-card{grid-column:span 6}.skill-card:last-child{grid-column:1/-1;min-height:10rem}}
+@media(max-width:39rem){
+ .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+ .skill-card,.skill-card:last-child{grid-column:auto;min-height:0;padding:.78rem}
+ .skill-ai{grid-column:1/-1;padding:1rem}
+ .skill-card h3{font-size:clamp(1.32rem,4.5vw,1.78rem);line-height:1.04}
+ .skill-card>p:not(.skill-number){font-size:.82rem;line-height:1.4;margin-bottom:.75rem}
+ .skill-card ul{gap:.29rem}.skill-card li{font-size:.68rem;padding:.25rem .34rem}
+}
